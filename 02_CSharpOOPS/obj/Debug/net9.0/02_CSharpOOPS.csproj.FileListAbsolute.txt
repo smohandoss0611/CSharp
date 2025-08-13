@@ -1,0 +1,14 @@
+/Users/smohandoss/Documents/GitHub/CSharp/02_CSharpOOPS/obj/Debug/net9.0/02_CSharpOOPS.GeneratedMSBuildEditorConfig.editorconfig
+/Users/smohandoss/Documents/GitHub/CSharp/02_CSharpOOPS/obj/Debug/net9.0/02_CSharpOOPS.AssemblyInfoInputs.cache
+/Users/smohandoss/Documents/GitHub/CSharp/02_CSharpOOPS/obj/Debug/net9.0/02_CSharpOOPS.AssemblyInfo.cs
+/Users/smohandoss/Documents/GitHub/CSharp/02_CSharpOOPS/obj/Debug/net9.0/02_CSharpOOPS.csproj.CoreCompileInputs.cache
+/Users/smohandoss/Documents/GitHub/CSharp/02_CSharpOOPS/bin/Debug/net9.0/02_CSharpOOPS
+/Users/smohandoss/Documents/GitHub/CSharp/02_CSharpOOPS/bin/Debug/net9.0/02_CSharpOOPS.deps.json
+/Users/smohandoss/Documents/GitHub/CSharp/02_CSharpOOPS/bin/Debug/net9.0/02_CSharpOOPS.runtimeconfig.json
+/Users/smohandoss/Documents/GitHub/CSharp/02_CSharpOOPS/bin/Debug/net9.0/02_CSharpOOPS.dll
+/Users/smohandoss/Documents/GitHub/CSharp/02_CSharpOOPS/bin/Debug/net9.0/02_CSharpOOPS.pdb
+/Users/smohandoss/Documents/GitHub/CSharp/02_CSharpOOPS/obj/Debug/net9.0/02_CSharpOOPS.dll
+/Users/smohandoss/Documents/GitHub/CSharp/02_CSharpOOPS/obj/Debug/net9.0/refint/02_CSharpOOPS.dll
+/Users/smohandoss/Documents/GitHub/CSharp/02_CSharpOOPS/obj/Debug/net9.0/02_CSharpOOPS.pdb
+/Users/smohandoss/Documents/GitHub/CSharp/02_CSharpOOPS/obj/Debug/net9.0/02_CSharpOOPS.genruntimeconfig.cache
+/Users/smohandoss/Documents/GitHub/CSharp/02_CSharpOOPS/obj/Debug/net9.0/ref/02_CSharpOOPS.dll

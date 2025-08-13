@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "01_CSharpBasics/1.0.0": {
+        "runtime": {
+          "01_CSharpBasics.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "01_CSharpBasics/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

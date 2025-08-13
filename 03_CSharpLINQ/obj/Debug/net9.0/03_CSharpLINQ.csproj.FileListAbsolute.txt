@@ -1,0 +1,14 @@
+/Users/smohandoss/Documents/GitHub/CSharp/03_CSharpLINQ/obj/Debug/net9.0/03_CSharpLINQ.GeneratedMSBuildEditorConfig.editorconfig
+/Users/smohandoss/Documents/GitHub/CSharp/03_CSharpLINQ/obj/Debug/net9.0/03_CSharpLINQ.AssemblyInfoInputs.cache
+/Users/smohandoss/Documents/GitHub/CSharp/03_CSharpLINQ/obj/Debug/net9.0/03_CSharpLINQ.AssemblyInfo.cs
+/Users/smohandoss/Documents/GitHub/CSharp/03_CSharpLINQ/obj/Debug/net9.0/03_CSharpLINQ.csproj.CoreCompileInputs.cache
+/Users/smohandoss/Documents/GitHub/CSharp/03_CSharpLINQ/bin/Debug/net9.0/03_CSharpLINQ
+/Users/smohandoss/Documents/GitHub/CSharp/03_CSharpLINQ/bin/Debug/net9.0/03_CSharpLINQ.deps.json
+/Users/smohandoss/Documents/GitHub/CSharp/03_CSharpLINQ/bin/Debug/net9.0/03_CSharpLINQ.runtimeconfig.json
+/Users/smohandoss/Documents/GitHub/CSharp/03_CSharpLINQ/bin/Debug/net9.0/03_CSharpLINQ.dll
+/Users/smohandoss/Documents/GitHub/CSharp/03_CSharpLINQ/bin/Debug/net9.0/03_CSharpLINQ.pdb
+/Users/smohandoss/Documents/GitHub/CSharp/03_CSharpLINQ/obj/Debug/net9.0/03_CSharpLINQ.dll
+/Users/smohandoss/Documents/GitHub/CSharp/03_CSharpLINQ/obj/Debug/net9.0/refint/03_CSharpLINQ.dll
+/Users/smohandoss/Documents/GitHub/CSharp/03_CSharpLINQ/obj/Debug/net9.0/03_CSharpLINQ.pdb
+/Users/smohandoss/Documents/GitHub/CSharp/03_CSharpLINQ/obj/Debug/net9.0/03_CSharpLINQ.genruntimeconfig.cache
+/Users/smohandoss/Documents/GitHub/CSharp/03_CSharpLINQ/obj/Debug/net9.0/ref/03_CSharpLINQ.dll

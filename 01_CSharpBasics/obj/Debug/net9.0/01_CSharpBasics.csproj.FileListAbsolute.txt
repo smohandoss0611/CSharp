@@ -1,0 +1,14 @@
+/Users/smohandoss/Documents/GitHub/CSharp/01_CSharpBasics/bin/Debug/net9.0/01_CSharpBasics
+/Users/smohandoss/Documents/GitHub/CSharp/01_CSharpBasics/bin/Debug/net9.0/01_CSharpBasics.deps.json
+/Users/smohandoss/Documents/GitHub/CSharp/01_CSharpBasics/bin/Debug/net9.0/01_CSharpBasics.runtimeconfig.json
+/Users/smohandoss/Documents/GitHub/CSharp/01_CSharpBasics/bin/Debug/net9.0/01_CSharpBasics.dll
+/Users/smohandoss/Documents/GitHub/CSharp/01_CSharpBasics/bin/Debug/net9.0/01_CSharpBasics.pdb
+/Users/smohandoss/Documents/GitHub/CSharp/01_CSharpBasics/obj/Debug/net9.0/01_CSharpBasics.GeneratedMSBuildEditorConfig.editorconfig
+/Users/smohandoss/Documents/GitHub/CSharp/01_CSharpBasics/obj/Debug/net9.0/01_CSharpBasics.AssemblyInfoInputs.cache
+/Users/smohandoss/Documents/GitHub/CSharp/01_CSharpBasics/obj/Debug/net9.0/01_CSharpBasics.AssemblyInfo.cs
+/Users/smohandoss/Documents/GitHub/CSharp/01_CSharpBasics/obj/Debug/net9.0/01_CSharpBasics.csproj.CoreCompileInputs.cache
+/Users/smohandoss/Documents/GitHub/CSharp/01_CSharpBasics/obj/Debug/net9.0/01_CSharpBasics.dll
+/Users/smohandoss/Documents/GitHub/CSharp/01_CSharpBasics/obj/Debug/net9.0/refint/01_CSharpBasics.dll
+/Users/smohandoss/Documents/GitHub/CSharp/01_CSharpBasics/obj/Debug/net9.0/01_CSharpBasics.pdb
+/Users/smohandoss/Documents/GitHub/CSharp/01_CSharpBasics/obj/Debug/net9.0/01_CSharpBasics.genruntimeconfig.cache
+/Users/smohandoss/Documents/GitHub/CSharp/01_CSharpBasics/obj/Debug/net9.0/ref/01_CSharpBasics.dll
