@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("03_CSharpLINQ")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+239ab11474a7eb9d1ffe6fd9ccf3784183bb83c5")]
 [assembly: System.Reflection.AssemblyProductAttribute("03_CSharpLINQ")]
 [assembly: System.Reflection.AssemblyTitleAttribute("03_CSharpLINQ")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
